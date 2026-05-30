@@ -1,0 +1,6 @@
+{
+  "name": "Glass House by Coffee Project",
+  "description": "A premium, botanical-inspired landing page for Glass House by Coffee Project, a luxury café and restaurant in Las Piñas, Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

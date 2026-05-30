@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  
+  --color-forest: #1D2C23;
+  --color-botanical: #314338;
+  --color-cream: #F6F2EA;
+  --color-beige: #EFE8DC;
+  --color-gold: #C7A86B;
+}
+
+/* Custom scrollbar and premium elements */
+html {
+  scroll-behavior: smooth;
+  background-color: #1D2C23; /* Forest green as default template base */
+  color: #F6F2EA; /* Cream as default template base text */
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: #C7A86B;
+  color: #1D2C23;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1D2C23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #314338;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C7A86B;
+}
+
+/* Frosted Glass Utilities */
+@utility glass {
+  background: rgba(255, 255, 255, 0.08); 
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+@utility glass-light {
+  background: rgba(246, 242, 234, 0.75); 
+  backdrop-filter: blur(16px); 
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(199, 168, 107, 0.2);
+}
+
+@utility glass-dark {
+  background: rgba(29, 44, 35, 0.8); 
+  backdrop-filter: blur(16px); 
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility gold-glow {
+  box-shadow: 0 0 15px rgba(199, 168, 107, 0.35);
+}
+
+@utility card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  &:hover {
+    transform: translateY(-4px); 
+    border-color: #C7A86B; 
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 0 15px rgba(199, 168, 107, 0.2);
+  }
+}
+
+/* Custom fine-grained details */
+.bg-cream {
+  background-color: #F6F2EA;
+}
+.text-forest {
+  color: #1D2C23;
+}
+.text-gold {
+  color: #C7A86B;
+}
+.bg-forest {
+  background-color: #1D2C23;
+}
+.border-gold {
+  border-color: #C7A86B;
+}
+
+/* Spinner helper */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
